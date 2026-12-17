@@ -1,0 +1,3 @@
+interface:
+  display_name: "PDF to Accessible HTML"
+  short_description: "Convert a PDF into WCAG 2.1 AA semantic HTML"
